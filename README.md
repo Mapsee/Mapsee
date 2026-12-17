@@ -3,6 +3,7 @@
 I'm [Nicole](https://www.nxinl.dev/), a fourth-year student at the University of Toronto pursuing a computer science specialist and a math minor. 
 
 ## Contact 
+- Web: https://www.nxinl.dev/
 - Email: nxinleung@gmail.com
 - Discord: nxinl
 
